@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --color-bg:#F7F6F1; --color-surface:#fff; --color-primary:#829B88; --color-dark:#5C7563;
+  --color-secondary:#A8B49A; --color-ink:#343B36; --color-muted:#5A625B; --color-line:#E8E9E1;
+  --font-display:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+}
+body{background:var(--color-bg);color:var(--color-ink)}
+:focus-visible{outline:2px solid var(--color-dark);outline-offset:3px}
+:root[data-theme="dark"]{color-scheme:dark;--color-bg:#1E2320;--color-surface:#282E2A;--color-ink:#E9EBE5;--color-muted:#AAB2A9;--color-line:#3A423C;--color-dark:#A9C3AF;--color-secondary:#4F5C49}
+:root[data-motion="off"] *{animation:none!important;transition:none!important}
+.recharts-default-tooltip{background:var(--color-surface)!important;border-color:var(--color-line)!important}
+input:not([type=checkbox]),select,textarea{font-size:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
