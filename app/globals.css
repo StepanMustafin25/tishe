@@ -1,8 +1,0 @@
-@import "tailwindcss";
-@theme {
-  --color-bg:#F7F6F1; --color-surface:#fff; --color-primary:#829B88; --color-dark:#647D6B;
-  --color-secondary:#A8B49A; --color-ink:#343B36; --color-muted:#666E67; --color-line:#E8E9E1;
-  --font-display:"Iowan Old Style","Palatino Linotype",Georgia,serif;
-}
-body{background:var(--color-bg);color:var(--color-ink)}
-:focus-visible{outline:2px solid var(--color-dark);outline-offset:3px}
